@@ -1,0 +1,7 @@
+{
+  "name": "GST-Smart Vendor & Admin ERP",
+  "description": "A comprehensive Vendor Mobile UI and Admin Desktop ERP with GST-inclusive pricing, inventory management, and automated invoicing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
